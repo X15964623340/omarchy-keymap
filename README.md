@@ -28,6 +28,14 @@ Enable it later, or move it to another section:
 omarchy plugin enable zheng.keymap right    # left | centerBegin | center | centerEnd | tray | right
 ```
 
+## Open it without the mouse
+
+The panel registers its own IPC target, so a keybinding can summon it:
+
+```bash
+omarchy-shell zheng.keymap toggle
+```
+
 ## Update and remove
 
 ```bash

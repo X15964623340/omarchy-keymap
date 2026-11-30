@@ -13,7 +13,7 @@ Panel {
   id: root
   moduleName: "zheng.keymap"
   ipcTarget: "zheng.keymap"
-  manageIpc: false
+  manageIpc: true
 
   property var anchorItem: null
   property var hostWidget: null
