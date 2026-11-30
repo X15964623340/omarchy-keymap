@@ -1,0 +1,14 @@
+{
+  "panel.title": "Shortcut map",
+  "panel.subtitle": "Pick a group and the matching keys light up · Esc to close",
+  "panel.loading": "Reading bindings…",
+  "panel.count": "%1 / %2 bindings",
+  "panel.empty": "No bindings were read",
+  "panel.hint": "Press R to read again. These are Omarchy's live bindings, so a rebind shows up here.",
+  "group.all": "All",
+  "group.window": "Windows",
+  "group.workspace": "Workspaces",
+  "group.apps": "Apps",
+  "group.system": "System",
+  "bar.label": "Keys"
+}

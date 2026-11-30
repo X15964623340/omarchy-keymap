@@ -1,0 +1,14 @@
+{
+  "panel.title": "快捷键地图",
+  "panel.subtitle": "点分组，键盘上对应的键会亮起来 · Esc 关闭",
+  "panel.loading": "正在读取键位…",
+  "panel.count": "%1 / %2 条",
+  "panel.empty": "没有读到任何键位",
+  "panel.hint": "按 R 重新读一次。这里列的是 Omarchy 当前的绑定，改过键位会自动反映。",
+  "group.all": "全部",
+  "group.window": "窗口",
+  "group.workspace": "工作区",
+  "group.apps": "应用",
+  "group.system": "系统",
+  "bar.label": "键位"
+}

@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "id": "zheng.keymap",
+  "name": "Keymap",
+  "version": "1.0.0",
+  "author": "zheng",
+  "license": "MIT",
+  "description": "A beginner-friendly shortcut map for Omarchy: a drawn keyboard whose keys light up per group, beside the live grouped list of your bindings.",
+  "kinds": ["bar-widget"],
+  "entryPoints": {
+    "barWidget": "BarWidget.qml"
+  },
+  "barWidget": {
+    "displayName": "Keymap",
+    "description": "Draws a keyboard that lights up the keys used by each binding group, next to the live list of shortcuts.",
+    "category": "Help",
+    "allowMultiple": false,
+    "defaultSection": "right",
+    "defaults": {
+      "showLabel": false
+    },
+    "schema": [
+      {
+        "key": "showLabel",
+        "type": "boolean",
+        "label": "Show a \"keys\" label next to the icon",
+        "defaultValue": false
+      }
+    ]
+  }
+}
